@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-    int partitions(unsigned char cards[10], int subtotal)
+    int partitions(unsigned char cards[10] @nozeroterm, int subtotal)
     {
       int m=0;
       int i, total;
